@@ -1,1 +1,1 @@
-Welcome to the app wiki!
+Welcome to the Webifycms developer's wiki!
