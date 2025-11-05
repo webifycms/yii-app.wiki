@@ -12,9 +12,9 @@ git rebase main
 
 ```bash
 git add .
-// For a single line commit message
+// For a single-line commit message
 git command -m "The commit message"
-// For multi line commit message
+// For multi-line commit message
 git commit -m "
 > * Commit message 1
 > * Commit message 2"
@@ -32,12 +32,14 @@ git checkout -b issue-20-fix-configurations
 4. Time to cherry-pick the commit, the magic step. "cherry-pick" the commit to the new feature branch.
 
 ```bash
-// Get back to local branch to get the commit hash
+// Get back to the local branch to get the commit hash
 git checkout local
 git log
-// From the log copy the commit hash (hdfQFgfu1255) which is needed to cherry pick
+// From the log copy, the commit hash (hdfQFgfu1255) is needed to cherry-pick
 git checkout issue-20-fix-configurations
 git cherry-pick hdfQFgfu1255
 ```
 
 5. Finally, push and create a pull request.
+
+> ⚠️ Don't ever push the local branch to the remote.
