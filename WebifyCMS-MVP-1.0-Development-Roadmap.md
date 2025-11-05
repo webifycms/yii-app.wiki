@@ -1,5 +1,3 @@
-# WebifyCMS MVP 1.0 Development Roadmap
-
 Welcome to the official development roadmap for the WebifyCMS MVP 1.0 release! This document outlines our plan to build the core features needed for the first stable, usable version of the application.
 
 We are building this project in the open and welcome contributions. If you're interested in helping, please check our [Issues page](https://github.com/webifycms/app/issues) or feel free to open a discussion.
