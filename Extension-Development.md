@@ -205,5 +205,4 @@ If your helper function isn't available:
 
 ---
 
-**Last Updated:** 2025-12-06  
-**Version:** 1.0
+**Last Updated:** 2025-12-06
